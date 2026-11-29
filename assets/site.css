@@ -125,7 +125,7 @@ h3,h4{font-weight:600}
 .next ol{margin:0;padding-left:20px;color:#3b2c24}
 .next li{margin:4px 0}
 .policy-links{display:flex;flex-wrap:wrap;gap:6px 16px;margin:14px 0 0;font-size:14px}
-@media(max-width:900px){.checkout{grid-template-columns:1fr;gap:32px}.summary{position:static;order:-1}}
+@media(max-width:900px){.checkout{grid-template-columns:minmax(0,1fr);gap:32px}.summary{position:static;order:-1}}
 @media(max-width:560px){.fields{grid-template-columns:1fr}.pay-row .btn{width:100%;min-width:0}.simple-main{padding-top:32px}}
 
 /* Order status */
